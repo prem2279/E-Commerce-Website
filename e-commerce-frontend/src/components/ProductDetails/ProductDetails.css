@@ -1,0 +1,78 @@
+.product-details {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+  }
+  
+  .product-image {
+    max-width: 400px !important;
+    max-height: 400px !important;
+    height: max-content !important;
+    object-fit: contain;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .details-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .details-content h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .price {
+    font-size: 22px;
+    color: #007bff;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  .description {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .action-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .add-to-cart, .add-to-wishlist, .in-wishlist, .back-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .add-to-cart:hover, .add-to-wishlist:hover, .back-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .in-wishlist {
+    background-color: #28a745;
+  }
+  
+  .add-to-cart:disabled, .in-wishlist:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+  
+  .back-button {
+    margin-top: 20px;
+    background-color: #6c757d;
+  }
+  

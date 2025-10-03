@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+h1 {
+  color: #fff;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  align-items: center; /* Align items vertically in the center */
+}
+
+.links li {
+  display: flex;      /* Makes sure each list item behaves as a flex container */
+  align-items: center; /* Center aligns content inside each list item */
+  margin-left: 2rem;
+}
+
+.links a,
+.links button {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+  background: none;  /* Remove any default button background */
+  border: none;      /* Remove button border */
+  cursor: pointer;   /* Make the button clickable like a link */
+}
+
+.links a:hover,
+.links button:hover {
+  color: #f1c40f;
+}
